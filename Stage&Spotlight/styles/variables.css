@@ -1,0 +1,46 @@
+/* =========================================
+   STAGE & SPOTLIGHT DESIGN TOKENS
+   ========================================= */
+:root {
+  /* --- Core Colors --- */
+  --color-primary: #1A46B8;       /* Royal Blue */
+  --color-primary-hover: #12348A;
+  --color-primary-light: rgba(26, 70, 184, 0.08);
+  
+  --color-accent: #FFC300;        /* Sunflower Yellow */
+  --color-accent-hover: #E6B000;
+  --color-accent-light: rgba(255, 195, 0, 0.15);
+
+  /* --- Neutrals --- */
+  --text-dark: #0A0A0A;           /* Deepest Charcoal */
+  --text-body: #4A4A4A;           /* High-readability Gray */
+  --text-light: #FFFFFF;
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F8F9FA;        /* Soft Off-white */
+
+  /* --- Typography Stacks --- */
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Instrument Sans', sans-serif;
+
+  /* --- Fluid Typography (Auto-scaling) --- */
+  --fs-h1: clamp(40px, 5vw, 72px);
+  --fs-h2: clamp(32px, 4vw, 56px);
+  --fs-h3: clamp(24px, 3vw, 32px);
+  --fs-body: 16px;
+  --fs-small: 14px;
+
+  /* --- UI Geometry --- */
+  --radius-pill: 999px;
+  --radius-card: 32px;
+  --container-width: 1240px;
+  
+  /* --- Shadows & Depth --- */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 12px 32px rgba(26, 70, 184, 0.08);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.06);
+
+  /* --- Transition Settings --- */
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+  --trans-fast: 0.2s var(--ease-standard);
+  --trans-mid: 0.4s var(--ease-standard);
+}
